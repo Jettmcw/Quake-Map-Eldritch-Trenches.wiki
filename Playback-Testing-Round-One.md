@@ -1,1 +1,1 @@
-To be updated.
+Round one of playtesting hasn't happened yet.
